@@ -12,7 +12,8 @@ and high-frequency noise. A band-pass filter is used to emphasize QRS energy.Dif
 integration further enhance the QRS complexes before peak detection.
 
 ## PROCESSING FLOWCHART:
-<img width="1900" height="532" alt="image" src="https://github.com/user-attachments/assets/ca82a830-2c48-4da5-bdbe-3fda0846ccd5" />
+<img width="1082" height="262" alt="image" src="https://github.com/user-attachments/assets/95c04dfb-be51-4014-8e83-0f69ca144df9" />
+
 
 ## PROCEDURE
 1. Load the ECG and inspect its duration and amplitude.
@@ -32,16 +33,19 @@ integration further enhance the QRS complexes before peak detection.
 
 ## OUTPUT:
 ## FIGURE 1 - RAW ECG
-<img width="1672" height="785" alt="Screenshot 2026-10-26 204151" src="https://github.com/user-attachments/assets/7b9d5038-bac6-4297-aba9-761d1fcd4445" />
+<img width="765" height="633" alt="EXP1_FIG1" src="https://github.com/user-attachments/assets/a3a0936f-3ec1-4eda-aaf4-ab2e4af9cf3c" />
+
 
 ## FIGURE 2 - ECG AFTER BASELINE CORRECTION AND SMOOTHING
-<img width="1640" height="785" alt="Screenshot 2026-10-26 204436" src="https://github.com/user-attachments/assets/3fe2f2fa-1409-4528-88ae-c2338fb0d78f" />
+<img width="765" height="633" alt="EXP1_FIG2" src="https://github.com/user-attachments/assets/cd97f7d1-a3fb-41df-85c1-23512ee05055" />
+
 
 ## FIGURE 3- MOVING WINDOW INTEGRATED ECG
-<img width="1598" height="792" alt="Screenshot 2026-10-26 204525" src="https://github.com/user-attachments/assets/2f8a32c5-4e46-4624-b229-0b02d6f6d670" />
+<img width="741" height="634" alt="EXP1_FIG3" src="https://github.com/user-attachments/assets/01f195bc-ab3b-48a3-aa71-80f440f41224" />
+
 
 ## FIGURE 4- FILTERD ECG WITH DETECTED QRS CANDIDATES
-<img width="1582" height="788" alt="Screenshot 2026-10-26 204635" src="https://github.com/user-attachments/assets/90dda0ac-10d7-43e2-b1ec-ba1905dc26f5" />
+<img width="765" height="633" alt="EXP1_FIG4" src="https://github.com/user-attachments/assets/b9c5fb92-b223-4f51-a688-b60af618e79a" />
 
 ## RESULT:
 The experiment was performed successfully using MATLAB. The input was processed according to the 
