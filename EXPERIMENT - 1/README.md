@@ -47,6 +47,7 @@ integration further enhance the QRS complexes before peak detection.
 ## FIGURE 4- FILTERD ECG WITH DETECTED QRS CANDIDATES
 <img width="765" height="633" alt="EXP1_FIG4" src="https://github.com/user-attachments/assets/b9c5fb92-b223-4f51-a688-b60af618e79a" />
 
+
 ## RESULT:
 The experiment was performed successfully using MATLAB. The input was processed according to the 
 stated method and the expected biomedical output was obtained.
