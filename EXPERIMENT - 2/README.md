@@ -15,7 +15,7 @@ EEG can be analysed in the frequency domain using power spectral density. The sp
 into delta, theta, alpha, beta and gamma teaching bands, and numerical integration of PSD 
 estimates the power in each band.
 
-## PROCESSSING FLOWCHART:
+## PROCESSING FLOWCHART:
 <img width="1182" height="272" alt="image" src="https://github.com/user-attachments/assets/5ce48dbe-00ca-4ac9-a7b6-bc117f6d84f2" />
 
 
