@@ -33,7 +33,7 @@ A temporary disturbance is introduced to observe how the system responds and ret
 7. Plot the disturbance and control signals.
 8. Compare the responses for different feedback gains.
 
-## EXPECTED OBSERVATIONS:
+## OBSERVATIONS:
 1. Reference BP = 100 mmHg.
 2. Controller Gain = 2.
 3. Minimum Pressure During Disturbance = about 95 mmHg.
