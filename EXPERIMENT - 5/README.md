@@ -45,7 +45,7 @@ Missing values are handled using median imputation, and the dataset is divided i
 
 ## FIGURE 1 - CONFUSION MATRIX
 
-<img width="756" height="618" alt="EXP5_FIG1" src="https://github.com/user-attachments/assets/cbb80a69-8793-40e6-898f-b334e7d9b5d8" />
+<img width="785" height="618" alt="EXP5_FIG1" src="https://github.com/user-attachments/assets/905b15a0-f695-4058-b30c-0d38ae2e26ea" />
 
 ## FIGURE 2 - DECISION TREE CLASSIFIER
 
