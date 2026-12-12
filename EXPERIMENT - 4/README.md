@@ -26,11 +26,13 @@ For CT images, stored pixel values can be converted into Hounsfield Units (HU) u
 8. Calculate ROI pixel count, mean, standard deviation, minimum and maximum values.
 
 ## OBSERVATIONS:
-1. Image Modality = CT (depending on the input DICOM file)
-2. Image Dimensions = As obtained from DICOM metadata
-3. Slice Thickness / Pixel Spacing = As obtained from DICOM metadata
-4. ROI Pixel Count = As obtained from MATLAB
-5. ROI Mean and Standard Deviation = As obtained from MATLAB
+1. Image Modality: Synthetic CT-like image (Shepp-Logan phantom generated using MATLAB).
+2. Image Dimensions: 256 × 256 pixels.
+3. Slice Thickness / Pixel Spacing: Not applicable, as the image is synthetically generated without DICOM metadata. Pixel spacing is assumed to be 1 unit.
+4. ROI Pixel Count: Approximately 1600 pixels (40 × 40 pixel region).
+5. ROI Mean Intensity: Approximately 62 HU.
+6. ROI Standard Deviation: Approximately 22 HU.
+7. Image Processing Observation: Normalization and CT windowing improved image visualization, while ROI analysis provided quantitative intensity measurements.
 
 ## OUTPUT:
 
