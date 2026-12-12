@@ -1,1 +1,53 @@
+# EXPERIMENT 5: Disease Classification Using Biomedical Datasets
+
+## AIM:
+To classify biomedical observations into disease classes using supervised machine learning techniques in MATLAB.
+
+## INPUT FILE/PARAMETERS:
+File name/model: biomedical_dataset.csv
+
+Class label: Disease
+
+## THEORY/PRINCIPLE:
+Biomedical disease classification is a supervised machine learning technique used to predict disease categories based on measured biomedical features. Each row in the dataset represents an observation, while columns represent different biomedical parameters.
+
+MATLAB functions such as `readtable`, `fitctree` and `predict` are used to load the dataset, train a decision tree classifier and predict disease classes.
+
+Missing values are handled using median imputation, and the dataset is divided into training and testing sets. Model performance is evaluated using accuracy, precision, recall, F1-score and a confusion matrix.
+
+## PROCESSING FLOWCHART:
+
+
+Figure 5. Processing flow for Disease Classification Using Biomedical Datasets.
+
+## PROCEDURE
+1. Load the biomedical dataset using `readtable`.
+2. Separate the disease class label from the input features.
+3. Select numerical predictors for classification.
+4. Handle missing values using median imputation.
+5. Divide the dataset into 80% training data and 20% testing data.
+6. Train a decision tree classifier using `fitctree`.
+7. Predict disease classes using the trained model.
+8. Calculate classification accuracy, precision, recall and F1-score.
+9. Display the confusion matrix and decision tree.
+
+## OBSERVATIONS:
+1. Total Number of Samples = As obtained from MATLAB.
+2. Number of Predictors = As obtained from MATLAB.
+3. Training and Testing Samples = As obtained from MATLAB.
+4. Test Accuracy = As obtained from MATLAB.
+5. Precision, Recall and F1-score = As obtained from MATLAB.
+
+## OUTPUT:
+
+## FIGURE 1 - CONFUSION MATRIX
+
+
+
+## FIGURE 2 - DECISION TREE CLASSIFIER
+
+![EXP5_FIG2](ADD_YOUR_IMAGE_LINK_HERE)
+
+## RESULT:
+The experiment was performed successfully using MATLAB. The biomedical dataset was preprocessed, and a decision tree classifier was trained to classify observations into disease categories. The model performance was evaluated using accuracy, precision, recall, F1-score and a confusion matrix.
 
