@@ -36,12 +36,7 @@ Missing values are handled using median imputation, and the dataset is divided i
 2. Number of Numerical Predictors = 5 (Age, Glucose, Cholesterol, BMI and Blood Pressure).
 3. Training Samples = 240 and Testing Samples = 60.
 4. Classification Accuracy = 95.00%.
-5. Confusion Matrix Observations:
-   - Healthy: 20 correctly classified.
-   - HighRisk: 19 correctly classified and 1 misclassified.
-   - ModerateRisk: 18 correctly classified and 2 misclassified.
-
-6. Class-wise Performance:
+5. Class-wise Performance:
    - Healthy: Precision = 95.24%, Recall = 100%, F1-score = 97.56%.
    - HighRisk: Precision = 95%, Recall = 95%, F1-score = 95%.
    - ModerateRisk: Precision = 94.74%, Recall = 90%, F1-score = 92.31%.
