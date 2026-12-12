@@ -56,4 +56,4 @@ Missing values are handled using median imputation, and the dataset is divided i
 <img width="692" height="518" alt="EXP5_FIG3" src="https://github.com/user-attachments/assets/ece414b0-33e3-44e7-9ee4-648da7c63f51" />
 
 ## RESULT:
-The experiment was performed successfully using MATLAB. The biomedical dataset was preprocessed, and a decision tree classifier was trained to classify observations into disease categories. The model performance was evaluated using accuracy, precision, recall, F1-score and a confusion matrix.
+The experiment was successfully performed in MATLAB to classify diseases using a decision tree and evaluate its performance using classification metrics and a confusion matrix.
