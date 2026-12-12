@@ -40,15 +40,15 @@ For CT images, stored pixel values can be converted into Hounsfield Units (HU) u
 <img width="345" height="274" alt="EXP4_FIG1" src="https://github.com/user-attachments/assets/2a29f664-9ce4-48a5-85f4-9fbaa9cc95f4" />
 
 
-## FIGURE 2 - NORMALIZED DICOM IMAGE
+## FIGURE 2 - WINDOWED DICOM IMAGE
 <img width="341" height="275" alt="EXP4_FIG2" src="https://github.com/user-attachments/assets/62a68841-a4a1-41d0-b08a-7e45740366cd" />
 
 
-## FIGURE 3 - WINDOWED CT IMAGE
+## FIGURE 3 - SELECTED REGION OF INTEREST (ROI)
 <img width="345" height="274" alt="EXP4_FIG3" src="https://github.com/user-attachments/assets/df6e2dee-8528-463b-afac-781bc9d039f9" />
 
 
-## FIGURE 4 - ROI ANALYSIS
+## FIGURE 4 - INTENSITY DISTRIBUTION WITHIN ROI 
 <img width="372" height="300" alt="EXP4_FIG4" src="https://github.com/user-attachments/assets/68758eca-7fe1-443c-b734-b5e1df608aaf" />
 
 
